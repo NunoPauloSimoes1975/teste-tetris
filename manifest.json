@@ -1,0 +1,15 @@
+{
+  "name": "Tetris For All - Pixar Edition",
+  "short_name": "TetrisForAll",
+  "start_url": "/?source=homescreen",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#0f1b2b",
+  "icons": [
+    {
+      "src": "assets/obomsoft_logo_512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
